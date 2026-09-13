@@ -26,7 +26,7 @@ from modules.suggested_questions import generate_suggested_questions
 load_dotenv()
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
     temperature=0
 )
 
@@ -546,10 +546,9 @@ with col2:
 with col3:
 
     st.metric(
-        "AI Model",
-        "Llama 3.3"
-    )
-
+    "AI Model",
+    "GPT-OSS-120B"
+)
 
 # ==========================================
 # FOOTER
